@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Aimeri Info</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app" class="hidden">
+    <section class="window">
+      <header class="topbar">
+        <div class="brand-mark">A</div>
+        <div class="brand"><div class="eyebrow">AIMERI SYSTEMS</div><h1>Character <span>Information</span></h1></div>
+        <div class="top-meta"><span class="live-dot"></span><span>PERSONAL PROFILE</span><span id="server-id">ID —</span></div>
+        <button class="icon-btn" id="close" aria-label="Close">×</button>
+      </header>
+      <div class="profile-strip">
+        <div class="avatar" id="avatar">?</div>
+        <div class="profile-name"><div class="eyebrow">ACTIVE CHARACTER</div><h2 id="character-name">Loading character...</h2><div class="profile-sub" id="character-sub">Citizen ID unavailable</div></div>
+        <div class="profile-badges"><span class="pill" id="job-pill">UNEMPLOYED</span><span class="pill muted" id="gang-pill">NO GANG</span></div>
+        <div class="profile-actions"><button class="action-btn" id="refresh">↻ <span>Refresh</span></button></div>
+      </div>
+      <nav class="tabs" id="tabs">
+        <button class="tab active" data-tab="overview">Overview</button>
+        <button class="tab" data-tab="identity">Identity</button>
+        <button class="tab" data-tab="employment">Employment</button>
+        <button class="tab" data-tab="finances">Finances</button>
+        <button class="tab" data-tab="status">Status & Location</button>
+        <button class="tab" data-tab="vehicle">Vehicle</button>
+        <button class="tab" data-tab="metadata">Metadata</button>
+      </nav>
+      <div class="content" id="content"></div>
+      <footer class="footer"><span>AIMERI INFO <b>v1.0.0</b></span><span id="updated">WAITING FOR DATA</span><span>FRAMEWORK DATA VIA AIMERI_BRIDGE</span></footer>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
